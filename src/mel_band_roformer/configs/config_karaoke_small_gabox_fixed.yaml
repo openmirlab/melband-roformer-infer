@@ -1,7 +1,9 @@
 # Corrected copy of GaboxR67/MelBandRoformers melbandroformers/karaoke/config_karaoke_small.yaml
 # (revision 7860d31d8cc1c73b46c1cbdc2b497210c97478ae). The upstream file indents `inference:`
 # under `training:`, so config.inference does not exist; here the inference block is moved to
-# the top level. Every other line is unchanged.
+# the top level, and the python/tuple tag is dropped so the bundled file loads with
+# yaml.safe_load like the other bundled configs (the loader turns the list into a tuple).
+# Every other line is unchanged.
 audio:
   chunk_size: 352800
   dim_f: 1024
@@ -33,7 +35,7 @@ model:
   stft_normalized: False
   mask_estimator_depth: 2
   multi_stft_resolution_loss_weight: 1.0
-  multi_stft_resolutions_window_sizes: !!python/tuple
+  multi_stft_resolutions_window_sizes:
   - 4096
   - 2048
   - 1024
