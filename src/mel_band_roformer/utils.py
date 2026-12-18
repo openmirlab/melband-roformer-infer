@@ -14,10 +14,12 @@ a single forward pass could hold in memory. Its chunk_size lookup falls back fro
 only declare it there. load_checkpoint_state centralizes checkpoint loading (both
 inference.py and clean_api.py use it) so a future compatibility tweak has one home.
 
-Reads: .mel_band_roformer.MelBandRoformer, torch
+Reads: .mel_band_roformer.MelBandRoformer, torch, contextlib.nullcontext
 """
 
 import time
+from contextlib import nullcontext
+
 import numpy as np
 import torch
 import sys
@@ -106,7 +108,9 @@ def demix_track(config, model, mix, device, first_chunk_time=None):
 
     windowing_array = get_windowing_array(C, fade_size, device)
 
-    with torch.amp.autocast('cuda'):
+    # Autocast only on CUDA: entering CUDA autocast for a CPU run changed nothing but warned.
+    autocast = torch.autocast(device_type="cuda") if torch.device(device).type == "cuda" else nullcontext()
+    with autocast:
         with torch.no_grad():
             if config.training.target_instrument is not None:
                 req_shape = (1, ) + tuple(mix.shape)

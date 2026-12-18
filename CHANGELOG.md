@@ -6,6 +6,13 @@
 
 ## Unreleased
 
+### Fixed
+
+- `demix_track` no longer enters CUDA autocast for CPU runs, which only produced a
+  "CUDA is not available" warning; CUDA behaviour is unchanged.
+- The residual (instrumental) output reuses the decoded input instead of reading the
+  file a second time; outputs are unchanged.
+
 ### Changed
 
 - GPU memory no longer grows with input length: `demix_track` keeps the mixture,
