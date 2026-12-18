@@ -6,6 +6,16 @@
 
 ## Unreleased
 
+### Changed
+
+- GPU memory no longer grows with input length: `demix_track` keeps the mixture,
+  the accumulated outputs and a single 1-D weight sum on the CPU, sending only the
+  current chunk to the GPU. Peak GPU memory for the default Kim vocals model fell
+  from 2.42 to 1.17 GB on a 5-minute input and from 4.01 to 1.17 GB on a 30-minute
+  input (RTX 4090). Outputs are bit-identical.
+- On CUDA, Linear weights are stored in fp16 (autocast casts them anyway) and
+  parameters are frozen.
+
 - Replace the stale Kim-vocals config fallback URL with an immutable copy
   already tracked in this repo. Its bytes match the packaged default config;
   default inference and checkpoint weights are unchanged. Add offline digest

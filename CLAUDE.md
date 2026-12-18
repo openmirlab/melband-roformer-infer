@@ -218,3 +218,15 @@ uv run ruff check .      # lint
 ## Distribution policy (2026-10-05)
 
 Install the current source from `https://github.com/openmirlab/melband-roformer-infer`. GitHub release workflows verify and build distributions but do not upload to PyPI. Existing PyPI versions, where any exist, are historical snapshots. Update installation examples to use Git when changing this package.
+
+## Memory changes (2026-12-18, issue 5)
+
+- `demix_track` keeps whole-track tensors on the CPU. The weighted product is still
+  computed on the device, and fp32 addition and division are IEEE-exact on either
+  device, so outputs are unchanged. Verified with the Kim golden tests (bit-exact) and
+  a whole-song SHA-256 comparison against the previous main on 5- and 30-minute inputs.
+- `prepare_model_for_inference` freezes parameters and, on CUDA, stores `nn.Linear`
+  weights in fp16; `tests/test_prepare_model.py` checks equality under autocast.
+- `tests/test_memory_length.py` fails on the previous main (400 s peaks 0.38 GB above
+  40 s) and passes with this change; it self-skips without CUDA or the cached checkpoint.
+

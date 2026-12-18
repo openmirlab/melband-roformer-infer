@@ -123,6 +123,12 @@ class _FakeModel:
     def eval(self):
         return self
 
+    def requires_grad_(self, _flag):
+        return self
+
+    def modules(self):
+        return iter(())
+
 
 class TestSessionLoadDeviceResolution:
     """MelBandRoformerSession.load() delegates to _resolve_device via clean_api."""
