@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- 67 checkpoints added to the package-owned TOML (37 -> 104 models), 58 of them also new
+  to the legacy JSON registry (115 -> 173): the GaboxR67 Mel-Band collection (vocals,
+  instrumental, karaoke, experimental; roles of the unconfigured `experimental/` files
+  are inferred from their names), becruily invert-clean, the SYH99999 FT series, anvuew
+  dereverb archives, and ZFTurbo's crowd, denoise/denoise-aggr and 4-stem release
+  checkpoints (GitHub release assets hashed after download). Licences are recorded as the
+  card states them, `none-stated` when absent. Each was downloaded (SHA-256 verified),
+  strict-loaded and run on a 12 s excerpt on CUDA; 4-stem models reconstruct the mixture
+  at 21-24 dB SDR.
+
 ## [0.2.0] - 2026-12-18
 
 ### Distribution
