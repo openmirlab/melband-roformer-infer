@@ -1037,6 +1037,48 @@
       "checkpoint": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235.ckpt",
       "config": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235_config_mel_64_2_1_88200_experimental.yaml",
       "category": "general"
+    },
+    "roformer-model-melband-roformer-4stems-ft-large-v1-by-syh99999": {
+      "name": "MelBand Roformer 4 Stems FT Large v1 (SYH99999)",
+      "checkpoint": "MelBandRoformer4StemFTLarge.ckpt",
+      "config": "config.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stems-ft-large-v2-by-syh99999": {
+      "name": "MelBand Roformer 4 Stems FT Large v2 (SYH99999)",
+      "checkpoint": "ver2.ckpt",
+      "config": "config.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stems-large-v1-by-aname": {
+      "name": "MelBand Roformer 4 Stems Large v1 (Aname)",
+      "checkpoint": "mel_band_roformer_4stems_large_ver1.ckpt",
+      "config": "config_large.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stems-xl-v1-by-aname": {
+      "name": "MelBand Roformer 4 Stems XL v1 (Aname)",
+      "checkpoint": "mel_band_roformer_4stems_xl_ver1.ckpt",
+      "config": "config_xl.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stem-ep-168-by-zfturbo": {
+      "name": "MelBand Roformer 4 Stems ep 168 SDR 7.81 (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_168_sdr_7.8127.ckpt",
+      "config": "model_mel_band_roformer_ep_168_sdr_7.8127_config_mel_256_6_1_88200.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-experimental-4stem-ep-15-by-zfturbo": {
+      "name": "MelBand Roformer 4 Stems experimental ep 15 SDR 6.49 (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-experimental-4stem-ep-9-by-zfturbo": {
+      "name": "MelBand Roformer 4 Stems experimental ep 9 SDR 6.53 (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.yaml",
+      "category": "general"
     }
   }
 }
