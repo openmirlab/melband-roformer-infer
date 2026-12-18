@@ -4,6 +4,21 @@
 
 ### Added
 
+- 67 checkpoints added to the package-owned TOML (37 -> 104 models), 58 of them also new
+  to the legacy JSON registry (115 -> 173): the GaboxR67 Mel-Band collection (vocals,
+  instrumental, karaoke, experimental; roles of the unconfigured `experimental/` files
+  are inferred from their names), becruily invert-clean, the SYH99999 FT series, anvuew
+  dereverb archives, and ZFTurbo's crowd, denoise/denoise-aggr and 4-stem release
+  checkpoints (GitHub release assets hashed after download). Licences are recorded as the
+  card states them, `none-stated` when absent. Each was downloaded (SHA-256 verified),
+  strict-loaded and run on a 12 s excerpt on CUDA; 4-stem models reconstruct the mixture
+  at 21-24 dB SDR.
+- `skip_connection` support, ported from upstream ZFTurbo MSST (MIT): before each layer
+  the outputs of all earlier layers are added. The config key used to be dropped
+  silently, which loaded such checkpoints strictly but produced wrong output. With
+  matching settings our model equals MSST's bit for bit (CPU fp32, ZFTurbo ep_15).
+- Seven 4-stem checkpoints that need it: SYH99999 4 Stems FT Large v1/v2, Aname 4 Stems
+  Large/XL, ZFTurbo ep_168 and experimental ep_15/ep_9 (category `general`).
 - Gabox small instrumental (experimental) and small karaoke checkpoints. Their
   upstream `config_karaoke_small.yaml` indents `inference:` under `training:`, so this
   package ships a corrected copy (`configs/config_karaoke_small_gabox_fixed.yaml`;

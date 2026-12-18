@@ -99,7 +99,7 @@ Bundle").
 
 ## Weights hosting (org constitution article 4)
 
-The 115 registry entries reference third-party checkpoint hosts at runtime;
+The 182 registry entries reference third-party checkpoint hosts at runtime;
 no weights are committed here, and the default Kim config is packaged. This
 registry was bulk-imported from
 python-audio-separator's `models.json`, which shares checkpoint/config

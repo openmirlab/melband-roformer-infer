@@ -300,9 +300,11 @@ class MelBandRoformer(Module):
             multi_stft_window_fn: Callable = torch.hann_window,
             match_input_audio_length=False,  # if True, pad output tensor to match length of input tensor
             mlp_expansion_factor=4,
+            skip_connection=False,  # upstream MSST: each layer also receives the sum of all earlier layer outputs
     ):
         super().__init__()
 
+        self.skip_connection = skip_connection
         self.stereo = stereo
         self.audio_channels = 2 if stereo else 1
         self.num_stems = num_stems
@@ -470,7 +472,14 @@ class MelBandRoformer(Module):
 
         # axial / hierarchical attention
 
-        for time_transformer, freq_transformer in self.layers:
+        # skip_connection follows upstream ZFTurbo MSST (models/bs_roformer/mel_band_roformer.py, MIT):
+        # before layer i, add the outputs of every earlier layer; layer i's output is then stored.
+        store = [None] * len(self.layers)
+        for i, (time_transformer, freq_transformer) in enumerate(self.layers):
+            if self.skip_connection:
+                for j in range(i):
+                    x = x + store[j]
+
             x = rearrange(x, 'b t f d -> b f t d')
             x, ps = pack([x], '* t d')
 
@@ -483,6 +492,9 @@ class MelBandRoformer(Module):
             x = freq_transformer(x)
 
             x, = unpack(x, ps, '* f d')
+
+            if self.skip_connection:
+                store[i] = x
 
         num_stems = len(self.mask_estimators)
 
