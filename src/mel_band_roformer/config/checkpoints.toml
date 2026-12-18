@@ -777,3 +777,1524 @@ name = "config_dereverb_echo_mel_band_roformer_v2.yaml"
 url = "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_dereverb_echo_mel_band_roformer_v2.yaml"
 sha256 = "b801c49dbc09372f85281127adde7ded28f475d98e9940efba4a2f45202b38f2"
 size = 1105
+
+[models.roformer-model-melband-roformer-invert-clean-by-becruily]
+model = "becruily-melband-roformer-invert-clean"
+license = "none-stated"
+provenance = "becruily/mel-band-roformer-invert-clean Hugging Face repository"
+source_revision = "f1cf2df989d99b255f57f80f817fd3e46fa6595d"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-invert-clean-by-becruily.artifacts]]
+kind = "checkpoint"
+name = "becruily_invert_clean.ckpt"
+url = "https://huggingface.co/becruily/mel-band-roformer-invert-clean/resolve/f1cf2df989d99b255f57f80f817fd3e46fa6595d/becruily_invert_clean.ckpt"
+sha256 = "1b57697b744d958d915990216d7e32dc1139d1a77b3263ed51de9b07f5e586aa"
+size = 456627235
+
+[[models.roformer-model-melband-roformer-invert-clean-by-becruily.artifacts]]
+kind = "config"
+name = "config_becruily_invert_clean.yaml"
+url = "https://huggingface.co/becruily/mel-band-roformer-invert-clean/resolve/f1cf2df989d99b255f57f80f817fd3e46fa6595d/config_becruily_invert_clean.yaml"
+sha256 = "d5a9551d1f1d1b2f0ac4b911a62d6deb36bbe3b965dadb6207dbe19ba002b547"
+size = 1174
+
+# cand 8 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352768 hop 512
+[models.roformer-model-melband-roformer-dereverb-8-256dim-6depth-by-anvuew]
+model = "anvuew-melband-roformer-dereverb-8-256dim-6depth"
+license = "gpl-3.0"
+provenance = "anvuew/dereverb_mel_band_roformer Hugging Face repository, 'archive only/8_256_6'"
+source_revision = "cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-dereverb-8-256dim-6depth-by-anvuew.artifacts]]
+kind = "checkpoint"
+name = "deverb_mel_band_roformer_8_256dim_6depth.ckpt"
+url = "https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06/archive%20only/8_256_6/deverb_mel_band_roformer_8_256dim_6depth.ckpt"
+sha256 = "c3469d6b383b7ae0fff8aa6cb292eedf1eec132d3a960cadeecdec145123566d"
+size = 438988833
+
+[[models.roformer-model-melband-roformer-dereverb-8-256dim-6depth-by-anvuew.artifacts]]
+kind = "config"
+name = "deverb_mel_band_roformer_8_256dim_6depth.yaml"
+url = "https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06/archive%20only/8_256_6/deverb_mel_band_roformer_8_256dim_6depth.yaml"
+sha256 = "c92cdc950e32e089cc30ddf936f607407e8c911dee3e925d5c5e7df3d11c12e5"
+size = 1880
+
+# cand 8 | COMPATIBLE | strict-load OK (model=828 ckpt=828 missing=0 unexpected=0 mismatch=0) | chunk 352768 hop 512
+[models.roformer-model-melband-roformer-dereverb-8-512dim-12depth-by-anvuew]
+model = "anvuew-melband-roformer-dereverb-8-512dim-12depth"
+license = "gpl-3.0"
+provenance = "anvuew/dereverb_mel_band_roformer Hugging Face repository, 'archive only/8_512_12'"
+source_revision = "cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-dereverb-8-512dim-12depth-by-anvuew.artifacts]]
+kind = "checkpoint"
+name = "deverb_mel_band_roformer_8_512dim_12depth.ckpt"
+url = "https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06/archive%20only/8_512_12/deverb_mel_band_roformer_8_512dim_12depth.ckpt"
+sha256 = "6bd652149c50c6b816cdde6dbbb6ab2702e742fe25ec66592c6eb1ba9eb1a1ce"
+size = 1708522165
+
+[[models.roformer-model-melband-roformer-dereverb-8-512dim-12depth-by-anvuew.artifacts]]
+kind = "config"
+name = "deverb_mel_band_roformer_8_512dim_12depth.yaml"
+url = "https://huggingface.co/anvuew/dereverb_mel_band_roformer/resolve/cef05ad2b5b3145ea5c149d3ad5d1f8439b34d06/archive%20only/8_512_12/deverb_mel_band_roformer_8_512dim_12depth.yaml"
+sha256 = "229b894bff24626cd2db9c2bed1588b066a9baa9001e0d1b096140c80ed60ec1"
+size = 1880
+
+# cand 10 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# same bytes as existing registry file MelBandRoformerSYHFT.ckpt (mb-json)
+[models.roformer-model-melband-roformer-kim-syhft-by-syh99999]
+model = "roformer-model-melband-roformer-kim-syhft-by-syh99999"
+license = "mit"
+provenance = "SYH99999/MelBandRoformerSYHFT Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror); config from SYH99999/MelBandRoformerSYHFT@260ce3b"
+source_revision = "260ce3b2de4398808291092b83e7f43027740544"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-kim-syhft-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformerSYHFT.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFT/resolve/260ce3b2de4398808291092b83e7f43027740544/MelBandRoformerSYHFT.ckpt"
+sha256 = "f319dfcde4396ea3106658f457f5eb0bc577e113491f61ae8bab216fe84b0c0c"
+size = 913096702
+
+[[models.roformer-model-melband-roformer-kim-syhft-by-syh99999.artifacts]]
+kind = "config"
+name = "config_vocals_mel_band_roformer_ft.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFT/resolve/260ce3b2de4398808291092b83e7f43027740544/config_vocals_mel_band_roformer_ft.yaml"
+sha256 = "d9ecc767ba148545de27dae65b8d2282297652067b6ffa5955d43d37f605408e"
+size = 1723
+
+# cand 10 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): no config in this repo; SYHFT V1 config reused (registry JSON already pairs all SYHFT versions with config_vocals_mel_band_roformer_ft.yaml)
+# same bytes as existing registry file MelBandRoformerSYHFTV2.ckpt (mb-json)
+[models.roformer-model-melband-roformer-kim-syhft-v2-by-syh99999]
+model = "roformer-model-melband-roformer-kim-syhft-v2-by-syh99999"
+license = "mit"
+provenance = "SYH99999/MelBandRoformerSYHFTV2 Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror); config from SYH99999/MelBandRoformerSYHFT@260ce3b"
+source_revision = "bd2e64674e16c1e9c48d4dfe6b5949588e5a7659"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-kim-syhft-v2-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformerSYHFTV2.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFTV2/resolve/bd2e64674e16c1e9c48d4dfe6b5949588e5a7659/MelBandRoformerSYHFTV2.ckpt"
+sha256 = "2e99f8efa5315300c197295592bd7e56c21c1d77e1884c904b5128c54a2a4632"
+size = 913095346
+
+[[models.roformer-model-melband-roformer-kim-syhft-v2-by-syh99999.artifacts]]
+kind = "config"
+name = "config_vocals_mel_band_roformer_ft.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFT/resolve/260ce3b2de4398808291092b83e7f43027740544/config_vocals_mel_band_roformer_ft.yaml"
+sha256 = "d9ecc767ba148545de27dae65b8d2282297652067b6ffa5955d43d37f605408e"
+size = 1723
+
+# cand 10 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): no config in this repo; SYHFT V1 config reused (registry JSON already pairs all SYHFT versions with config_vocals_mel_band_roformer_ft.yaml)
+# same bytes as existing registry file MelBandRoformerSYHFTV2.5.ckpt (mb-json)
+[models.roformer-model-melband-roformer-kim-syhft-v2-5-by-syh99999]
+model = "roformer-model-melband-roformer-kim-syhft-v2-5-by-syh99999"
+license = "mit"
+provenance = "SYH99999/MelBandRoformerSYHFTV2.5 Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror); config from SYH99999/MelBandRoformerSYHFT@260ce3b"
+source_revision = "be3d5e2fcdf59e4af3db4ea0dc1742930ed3231d"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-kim-syhft-v2-5-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformerSYHFTV2.5.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFTV2.5/resolve/be3d5e2fcdf59e4af3db4ea0dc1742930ed3231d/MelBandRoformerSYHFTV2.5.ckpt/MelBandRoformerSYHFTV2.5.ckpt"
+sha256 = "916e3a2c1e63b1457bcad823b98ca705e4933deffd2a5ab3a370e10f68bf47e2"
+size = 913090472
+
+[[models.roformer-model-melband-roformer-kim-syhft-v2-5-by-syh99999.artifacts]]
+kind = "config"
+name = "config_vocals_mel_band_roformer_ft.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFT/resolve/260ce3b2de4398808291092b83e7f43027740544/config_vocals_mel_band_roformer_ft.yaml"
+sha256 = "d9ecc767ba148545de27dae65b8d2282297652067b6ffa5955d43d37f605408e"
+size = 1723
+
+# cand 10 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): no config in this repo; SYHFT V1 config reused (registry JSON already pairs all SYHFT versions with config_vocals_mel_band_roformer_ft.yaml)
+# same bytes as existing registry file MelBandRoformerSYHFTV3Epsilon.ckpt (mb-json)
+[models.roformer-model-melband-roformer-kim-syhft-v3-by-syh99999]
+model = "roformer-model-melband-roformer-kim-syhft-v3-by-syh99999"
+license = "none-stated"
+provenance = "SYH99999/MelBandRoformerSYHFTV3Epsilon Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror); config from SYH99999/MelBandRoformerSYHFT@260ce3b"
+source_revision = "97611999f1311e384c2320c6c3bf9cde0d1319aa"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-kim-syhft-v3-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformerSYHFTV3Epsilon.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFTV3Epsilon/resolve/97611999f1311e384c2320c6c3bf9cde0d1319aa/MelBandRoformerSYHFTV3Epsilon.ckpt"
+sha256 = "4c886092e4aae13aa089263a0d54d483643f58c16ec221aed37268e2c1031397"
+size = 913090472
+
+[[models.roformer-model-melband-roformer-kim-syhft-v3-by-syh99999.artifacts]]
+kind = "config"
+name = "config_vocals_mel_band_roformer_ft.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformerSYHFT/resolve/260ce3b2de4398808291092b83e7f43027740544/config_vocals_mel_band_roformer_ft.yaml"
+sha256 = "d9ecc767ba148545de27dae65b8d2282297652067b6ffa5955d43d37f605408e"
+size = 1723
+
+# cand 10 | COMPATIBLE | strict-load OK (model=804 ckpt=804 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file MelBandRoformerBigSYHFTV1.ckpt (mb-json)
+[models.roformer-model-melband-roformer-kim-big-syhft-v1-by-syh99999]
+model = "roformer-model-melband-roformer-kim-big-syhft-v1-by-syh99999"
+license = "mit"
+provenance = "SYH99999/MelBandRoformerBigSYHFTV1Fast Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror)"
+source_revision = "96f4ae8e3f690e51ef26b3bef84531c944f5341b"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-kim-big-syhft-v1-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformerBigSYHFTV1.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformerBigSYHFTV1Fast/resolve/96f4ae8e3f690e51ef26b3bef84531c944f5341b/MelBandRoformerBigSYHFTV1.ckpt"
+sha256 = "e2327e3e81f19e67c307f8c830c54267c09ecb0e9c6ad2b40a80c310899c955f"
+size = 1479738496
+
+[[models.roformer-model-melband-roformer-kim-big-syhft-v1-by-syh99999.artifacts]]
+kind = "config"
+name = "config.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformerBigSYHFTV1Fast/resolve/96f4ae8e3f690e51ef26b3bef84531c944f5341b/config.yaml"
+sha256 = "2e62059b2cca71f6ef6f71a8202e979acc8008593c1fc75035663d1c750a4b7b"
+size = 907
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load; role guessed from filename
+[models.roformer-model-melband-roformer-exp-fullness-by-gabox]
+model = "gabox-melband-roformer-exp-fullness"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-fullness-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Fullness.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Fullness.ckpt"
+sha256 = "c67f47fa84146c8182f0061c194a51782439fe732e6ffecb810f0e4af7026f6d"
+size = 913091027
+
+[[models.roformer-model-melband-roformer-exp-fullness-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv10-by-gabox]
+model = "gabox-melband-roformer-exp-instv10"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv10-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV10.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/INSTV10.ckpt"
+sha256 = "6eb987c3fd93c66adfea2e4284d1da668e80a98f75b6436b4be454780a728182"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv10-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv8-by-gabox]
+model = "gabox-melband-roformer-exp-instv8"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv8-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV8.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/INSTV8.ckpt"
+sha256 = "5d51dae045064a5817cd7588c46bfe2f93542d4dbe66c1e1a6e75ca081299a53"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv8-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv8n-by-gabox]
+model = "gabox-melband-roformer-exp-instv8n"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv8n-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV8N.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/INSTV8N.ckpt"
+sha256 = "25920c876e601d4ccbf1684b19ecdac4b9fcfcc7f48d2c095d81040ec3fecbea"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv8n-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv9-by-gabox]
+model = "gabox-melband-roformer-exp-instv9"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv9-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV9.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/INSTV9.ckpt"
+sha256 = "3b689ffa942c48353bbad9e8df7b96d61a24b5c50256b0052579b327552565c8"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv9-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-inst-fv8b-by-gabox]
+model = "gabox-melband-roformer-exp-inst-fv8b"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-inst-fv8b-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_FV8b.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Inst_FV8b.ckpt"
+sha256 = "5a28f79ae38b92caaeb37c5ccdf3912316b135414353ec0d5553d507e3de8ef7"
+size = 913027055
+
+[[models.roformer-model-melband-roformer-exp-inst-fv8b-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-inst-fv8-by-gabox]
+model = "gabox-melband-roformer-exp-inst-fv8"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-inst-fv8-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_Fv8.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Inst_Fv8.ckpt"
+sha256 = "026caebb240226f64b1611e623735bb14c042f772464292aa1a26e896a759cc5"
+size = 913027055
+
+[[models.roformer-model-melband-roformer-exp-inst-fv8-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-inst-fv9-by-gabox]
+model = "gabox-melband-roformer-exp-inst-fv9"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-inst-fv9-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_Fv9.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Inst_Fv9.ckpt"
+sha256 = "a6c02cd154bb49d6d08044a8dc935a94ec26d09f2a0e6a03cc80a65d05a98ff2"
+size = 913090472
+
+[[models.roformer-model-melband-roformer-exp-inst-fv9-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-karaoke-gaboxv2-by-gabox]
+model = "gabox-melband-roformer-exp-karaoke-gaboxv2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-karaoke-gaboxv2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Karaoke_GaboxV2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Karaoke_GaboxV2.ckpt"
+sha256 = "ec34be50327aeaf1a996c27977f5c30d1ac80c0076d69683d3e5184c31ea29d3"
+size = 913090472
+
+[[models.roformer-model-melband-roformer-exp-karaoke-gaboxv2-by-gabox.artifacts]]
+kind = "config"
+name = "karaokegabox_1750911344.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/karaoke/karaokegabox_1750911344.yaml"
+sha256 = "16b726891076fd0bebab9ce038240b51afb22b04eac6026a7f0356178dcb65b7"
+size = 1811
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load; role guessed from filename (Lead_VocalDereverb)
+[models.roformer-model-melband-roformer-exp-lead-vocaldereverb-by-gabox]
+model = "gabox-melband-roformer-exp-lead-vocaldereverb"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-lead-vocaldereverb-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Lead_VocalDereverb.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/Lead_VocalDereverb.ckpt"
+sha256 = "097c13b298414905651867ef315d881bbf2604a5c04be28820ed5946338b3eb4"
+size = 913031195
+
+[[models.roformer-model-melband-roformer-exp-lead-vocaldereverb-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-inst-fv7b-by-gabox]
+model = "gabox-melband-roformer-exp-inst-fv7b"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-inst-fv7b-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_fv7b.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/inst_fv7b.ckpt"
+sha256 = "3cf9538616c835575eb07bef1fe4550b2406c852919a5644d22e9ae84a2ec6ba"
+size = 913030778
+
+[[models.roformer-model-melband-roformer-exp-inst-fv7b-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv7beta-by-gabox]
+model = "gabox-melband-roformer-exp-instv7beta"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv7beta-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "instv7beta.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/instv7beta.ckpt"
+sha256 = "1b4f12d81fd7fb02f38609216d59f0e42b3dca655fd90ca275ab5321b3e4d9aa"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv7beta-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv7beta2-by-gabox]
+model = "gabox-melband-roformer-exp-instv7beta2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv7beta2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "instv7beta2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/instv7beta2.ckpt"
+sha256 = "11dcd18b2bca5ff189924145a52c9e1a145632c7659aac59b239221dca4f1703"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv7beta2-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv7beta3-by-gabox]
+model = "gabox-melband-roformer-exp-instv7beta3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv7beta3-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "instv7beta3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/instv7beta3.ckpt"
+sha256 = "bc33cc26ab805b057e47a753241bc17102564af4bc1c0e76364f3bb6a31c09d2"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-exp-instv7beta3-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-instv7plus-by-gabox]
+model = "gabox-melband-roformer-exp-instv7plus"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-instv7plus-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "instv7plus.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/instv7plus.ckpt"
+sha256 = "7baf1aab873e534a186e2dcf6e64bebad2dbf3e2c49337729487294539118232"
+size = 913031195
+
+[[models.roformer-model-melband-roformer-exp-instv7plus-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+# same bytes as existing registry file mel_band_roformer_karaoke_gabox.ckpt (mb-json)
+[models.roformer-model-melband-roformer-exp-vocfv7beta1-by-gabox]
+model = "gabox-melband-roformer-exp-vocfv7beta1"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta1-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "vocfv7beta1.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/vocfv7beta1.ckpt"
+sha256 = "6bb98488b80e7797e6f447c0dd8f89f2b7040eebc5e839b5a59871b7a3a19265"
+size = 913091027
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta1-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-vocfv7beta2-by-gabox]
+model = "gabox-melband-roformer-exp-vocfv7beta2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "vocfv7beta2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/vocfv7beta2.ckpt"
+sha256 = "85bcaa03568f96e56b245302c177658e8cb83aa6e2f4ae260e67202db9d56123"
+size = 913030778
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta2-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load
+[models.roformer-model-melband-roformer-exp-vocfv7beta3-by-gabox]
+model = "gabox-melband-roformer-exp-vocfv7beta3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/experimental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta3-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "vocfv7beta3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/vocfv7beta3.ckpt"
+sha256 = "45463b0051651b7ed15677cc41f21bd384d66796938f46955617bf6f1d661988"
+size = 913030778
+
+[[models.roformer-model-melband-roformer-exp-vocfv7beta3-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-instv5-by-gabox]
+model = "gabox-melband-roformer-instv5"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-instv5-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV5.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/INSTV5.ckpt"
+sha256 = "38e935cf1e97afcc1de84d0bdb87dd8090bad530fa0df28e707d16448e1d38e2"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-instv5-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-instv5n-by-gabox]
+model = "gabox-melband-roformer-instv5n"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-instv5n-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "INSTV5N.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/INSTV5N.ckpt"
+sha256 = "175203923fac3e52ae00e7e37d41e8a7fef5020b6ee4e4144f4786daabc54b34"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-instv5n-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file INSTV6.ckpt (mb-json)
+[models.melband-roformer-instv6]
+model = "melband-roformer-instv6"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-instv6.artifacts]]
+kind = "checkpoint"
+name = "INSTV6.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/INSTV6.ckpt"
+sha256 = "677951b8556a27abe32e39705640638826e78101fa901a51ad73d20522be6d25"
+size = 913026650
+
+[[models.melband-roformer-instv6.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file INSTV6N.ckpt (mb-json)
+[models.melband-roformer-instv6n]
+model = "melband-roformer-instv6n"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-instv6n.artifacts]]
+kind = "checkpoint"
+name = "INSTV6N.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/INSTV6N.ckpt"
+sha256 = "802f3e5d183d7c4b50dea147c320e61634f5be6ff55fa899fdebeaf0f3cf7f42"
+size = 913026650
+
+[[models.melband-roformer-instv6n.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file INSTV7N.ckpt (mb-json)
+[models.melband-roformer-instv7n]
+model = "melband-roformer-instv7n"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-instv7n.artifacts]]
+kind = "checkpoint"
+name = "INSTV7N.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/INSTV7N.ckpt"
+sha256 = "b0ca36af5d1314be46b56c8a53b6be02f98511fa5d7e3e196fd895755e65be3c"
+size = 913026650
+
+[[models.melband-roformer-instv7n.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-experimentalv1-by-gabox]
+model = "gabox-melband-roformer-inst-experimentalv1"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-experimentalv1-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_ExperimentalV1.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_ExperimentalV1.ckpt"
+sha256 = "fb19b968287d31b6d229816342aa7f08f7e4010b7c61be2427fbdb0c04a8a020"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-experimentalv1-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file Inst_GaboxFVX.ckpt (mb-json)
+[models.melband-roformer-inst-gaboxfvx]
+model = "melband-roformer-inst-gaboxfvx"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gaboxfvx.artifacts]]
+kind = "checkpoint"
+name = "Inst_GaboxFVX.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_GaboxFVX.ckpt"
+sha256 = "545ef13b0cdbac505818a38db98e09c54e7c03ea17b4e0c895a531bfa352fa59"
+size = 913026650
+
+[[models.melband-roformer-inst-gaboxfvx.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxfv7z-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxfv7z"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv7z-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_GaboxFv7z.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_GaboxFv7z.ckpt"
+sha256 = "ef229f0dcd370c1767e4292981c59e5248814da45f32bfacebcc0f28adaa30a1"
+size = 913031195
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv7z-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxfv8-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxfv8"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv8-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_GaboxFv8.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_GaboxFv8.ckpt"
+sha256 = "50bfa127d21f419e0da89730867d28c7ac4484c9473e6f313d036bc8b429df80"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv8-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxfv9-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxfv9"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv9-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "Inst_GaboxFv9.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_GaboxFv9.ckpt"
+sha256 = "068d29a54e71f69ed871ca410e09b9877e153ad1439e825bd093573ea4de5762"
+size = 913091027
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv9-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file Inst_GaboxV7.ckpt (mb-json)
+[models.melband-roformer-inst-gaboxv7]
+model = "melband-roformer-inst-gaboxv7"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gaboxv7.artifacts]]
+kind = "checkpoint"
+name = "Inst_GaboxV7.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/Inst_GaboxV7.ckpt"
+sha256 = "e725a860176acb475d983a1ddd9c1a99a619c69cc9ceda808dd294d10db746a5"
+size = 913026650
+
+[[models.melband-roformer-inst-gaboxv7.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file denoisedebleed.ckpt (mb-json)
+[models.melband-roformer-denoise-debleed-gabox]
+model = "melband-roformer-denoise-debleed-gabox"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-denoise-debleed-gabox.artifacts]]
+kind = "checkpoint"
+name = "denoisedebleed.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/denoisedebleed.ckpt"
+sha256 = "91aa7a546ed2e93482e4629c982d35b0d258bb3de6eeab497fd91658cc86c7fd"
+size = 913026650
+
+[[models.melband-roformer-denoise-debleed-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-fv4-by-gabox]
+model = "gabox-melband-roformer-inst-fv4"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-fv4-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_Fv4.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_Fv4.ckpt"
+sha256 = "b03d9bf0fc643dabf006dee38fd798140b4884c1b65c573b4488c1a2a876ad84"
+size = 913091027
+
+[[models.roformer-model-melband-roformer-inst-fv4-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-fv4noise-by-gabox]
+model = "gabox-melband-roformer-inst-fv4noise"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-fv4noise-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_Fv4Noise.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_Fv4Noise.ckpt"
+sha256 = "f50296e913b9af3b5b3b961e92877ef0d4a74f9a433e796e89960c4c2b1abe53"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-fv4noise-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file mel_band_roformer_instrumental_gabox.ckpt (mb-json)
+[models.roformer-model-melband-roformer-inst-gabox2-by-gabox]
+model = "gabox-melband-roformer-inst-gabox2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gabox2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_gabox2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox2.ckpt"
+sha256 = "e03ca459c339f88b7521c367c897d0c3f5362b38a6cdb96cb28e625ca0f9931e"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-gabox2-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file inst_gabox3.ckpt (mb-json)
+[models.melband-roformer-inst-gabox3]
+model = "melband-roformer-inst-gabox3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gabox3.artifacts]]
+kind = "checkpoint"
+name = "inst_gabox3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox3.ckpt"
+sha256 = "f9ec9f299cf617bf6afe1c382f4b0761cd9bee78323da94889951812328e10fb"
+size = 913026650
+
+[[models.melband-roformer-inst-gabox3.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxbv1-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxbv1"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxbv1-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxBv1.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxBv1.ckpt"
+sha256 = "de972fb724601beef237abe94c8b934c73218e9baf3e344ab4c2333276e5cfe7"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-gaboxbv1-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file inst_gaboxBv2.ckpt (mb-json)
+[models.melband-roformer-inst-gabox-bv2]
+model = "melband-roformer-inst-gabox-bv2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gabox-bv2.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxBv2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxBv2.ckpt"
+sha256 = "6109687febb8f18cd5a45207fee35f18ba8b9467b18a4b2e982a3b7dc04a9d72"
+size = 913026650
+
+[[models.melband-roformer-inst-gabox-bv2.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file inst_gaboxBv3.ckpt (mb-json)
+[models.melband-roformer-inst-gaboxbv3]
+model = "melband-roformer-inst-gaboxbv3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gaboxbv3.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxBv3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxBv3.ckpt"
+sha256 = "5578545e094e584835b3184310ed1b12072f15d4b6ed8f4359ecc17358a66676"
+size = 913026650
+
+[[models.melband-roformer-inst-gaboxbv3.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=828 ckpt=828 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxflowersv10-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxflowersv10"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxflowersv10-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxFlowersV10.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxFlowersV10.ckpt"
+sha256 = "fe3aa51927beb60ff345b8b672c11760fb8bdaa6039d8c61631416a5b4f7a047"
+size = 489571079
+
+[[models.roformer-model-melband-roformer-inst-gaboxflowersv10-by-gabox.artifacts]]
+kind = "config"
+name = "v10.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/v10.yaml"
+sha256 = "e4a8d2ebb57986ce154ce066bca5674b6a3aeda3ed9d623fb49af450335efe1e"
+size = 1813
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxfv1-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxfv1"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv1-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxFv1.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxFv1.ckpt"
+sha256 = "31140eccf271d2a9e8a538b092b1f70dfd6471aa5ad163b22bccc758b9f38b62"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv1-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+[models.roformer-model-melband-roformer-inst-gaboxfv2-by-gabox]
+model = "gabox-melband-roformer-inst-gaboxfv2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxFv2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxFv2.ckpt"
+sha256 = "c446c34551333dd3d45b8d0708658a10f28c5e289f8ec27b5f0e22803681bef3"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-inst-gaboxfv2-by-gabox.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file inst_gaboxFv3.ckpt (mb-json)
+[models.melband-roformer-inst-gabox-fv3]
+model = "melband-roformer-inst-gabox-fv3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/instrumental/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-inst-gabox-fv3.artifacts]]
+kind = "checkpoint"
+name = "inst_gaboxFv3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gaboxFv3.ckpt"
+sha256 = "fbb229209a8942d34664e19d2f4862e357ea3108a4e8c04b69aa0aba523a4481"
+size = 913026650
+
+[[models.melband-roformer-inst-gabox-fv3.artifacts]]
+kind = "config"
+name = "inst_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/instrumental/inst_gabox.yaml"
+sha256 = "723af6755b5624be0a58351a13c930c472b51ef677cf2c7943394fefed7c3d4d"
+size = 920
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# same bytes as existing registry file mel_band_roformer_instrumental_gabox.ckpt (mb-json)
+[models.melband-roformer-voc-fv3]
+model = "melband-roformer-voc-fv3"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-voc-fv3.artifacts]]
+kind = "checkpoint"
+name = "voc_Fv3.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_Fv3.ckpt"
+sha256 = "49d81446b34a7848446efde7898b25bdc32fe872c2393617acb5356649f7ea93"
+size = 913026650
+
+[[models.melband-roformer-voc-fv3.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# same bytes as existing registry file voc_fv4.ckpt (mb-json)
+[models.melband-roformer-voc-fv4]
+model = "melband-roformer-voc-fv4"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-voc-fv4.artifacts]]
+kind = "checkpoint"
+name = "voc_fv4.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_fv4.ckpt"
+sha256 = "1a9657de5fd3ed87ad4fd1a9d2069743ecb33424836973ad0f3288e2a64e90bc"
+size = 913026650
+
+[[models.melband-roformer-voc-fv4.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-voc-fv5-by-gabox]
+model = "gabox-melband-roformer-voc-fv5"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-voc-fv5-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "voc_fv5.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_fv5.ckpt"
+sha256 = "6ede0504ddc55cb44b966a8212dac75a364f8157974cc40c8e92b9f5d4f17ce2"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-voc-fv5-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-voc-fv6-by-gabox]
+model = "gabox-melband-roformer-voc-fv6"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-voc-fv6-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "voc_fv6.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_fv6.ckpt"
+sha256 = "25033d944288cb032fc51faab044bbd7f90bb81e82cada637ecdec699c2ff773"
+size = 913031195
+
+[[models.roformer-model-melband-roformer-voc-fv6-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=828 ckpt=828 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-voc-fv7-by-gabox]
+model = "gabox-melband-roformer-voc-fv7"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-voc-fv7-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "voc_fv7.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_fv7.ckpt"
+sha256 = "77b9e4b54802d670c02daceb30c61ec825dc54ca6c29c34b03cdd5e9f78382b6"
+size = 489571079
+
+[[models.roformer-model-melband-roformer-voc-fv7-by-gabox.artifacts]]
+kind = "config"
+name = "v7.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/v7.yaml"
+sha256 = "f51b06e470a8f4e73e87fe97ff85fd2471b1034683c5a9088ab33d41a751ce2f"
+size = 1815
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-voc-gabox-by-gabox]
+model = "gabox-melband-roformer-voc-gabox"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-voc-gabox-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "voc_gabox.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.ckpt"
+sha256 = "ff802a67501fac70587c3ff4e8dbc89c2558e7d8911c92222dfea2aaac208517"
+size = 913026650
+
+[[models.roformer-model-melband-roformer-voc-gabox-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+[models.roformer-model-melband-roformer-voc-gabox2-by-gabox]
+model = "gabox-melband-roformer-voc-gabox2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-voc-gabox2-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "voc_gabox2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox2.ckpt"
+sha256 = "fac81dbebc0992503df55110d64d86c4fb74a1529527a819a253f3d20ef72bc1"
+size = 913031195
+
+[[models.roformer-model-melband-roformer-voc-gabox2-by-gabox.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# same bytes as existing registry file voc_gaboxFv1.ckpt (mb-json)
+[models.melband-roformer-voc-gabox-fv1]
+model = "melband-roformer-voc-gabox-fv1"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-voc-gabox-fv1.artifacts]]
+kind = "checkpoint"
+name = "voc_gaboxFv1.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gaboxFv1.ckpt"
+sha256 = "c4dff354d81152d1b4321f6491f242c060919148239fbfe22a1015513de4a7fe"
+size = 913026650
+
+[[models.melband-roformer-voc-gabox-fv1.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+# cand 7 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# same bytes as existing registry file voc_gaboxFv2.ckpt (mb-json)
+[models.melband-roformer-voc-gabox-fv2]
+model = "melband-roformer-voc-gabox-fv2"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository, melbandroformers/vocals/"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.melband-roformer-voc-gabox-fv2.artifacts]]
+kind = "checkpoint"
+name = "voc_gaboxFv2.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gaboxFv2.ckpt"
+sha256 = "2888813aa5b519941fa8548efc5a4331d63c61909007eb17fe95c367be230196"
+size = 913026650
+
+[[models.melband-roformer-voc-gabox-fv2.artifacts]]
+kind = "config"
+name = "voc_gabox.yaml"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/vocals/voc_gabox.yaml"
+sha256 = "32419582fa8c313199ab49be8f5cb2b5e3860769ca045b4788a960d72140cd39"
+size = 968
+
+[models.roformer-model-melband-roformer-4stem-ep-1-by-zfturbo]
+model = "roformer-model-melband-roformer-4stem-ep-1-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stem-ep-1-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_ep_1_sdr_8.2175.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_1_sdr_8.2175.ckpt"
+sha256 = "c50eb0498511fff2d7f3fc6d6385addae1d7cd6219c87a5be64f0a501e10eaf9"
+size = 234032732
+
+[[models.roformer-model-melband-roformer-4stem-ep-1-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_ep_1_sdr_8.2175.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_1_sdr_8.2175.yaml"
+sha256 = "32ff0b8c388cc5847a9606cda2f3b656dfabb2d28432ce4d4fd2abf7a39137b3"
+size = 2553
+
+# cand 11 | COMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 88200 hop 441
+[models.roformer-model-melband-roformer-4stem-ep-38-by-zfturbo]
+model = "roformer-model-melband-roformer-4stem-ep-38-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stem-ep-38-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_ep_38_sdr_6.4698.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_38_sdr_6.4698.ckpt"
+sha256 = "1e00a25bbfb5caafa3a93c1d3133ad256e32e4021552c91e20d3804ca27a6f95"
+size = 81867982
+
+[[models.roformer-model-melband-roformer-4stem-ep-38-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_ep_38_sdr_6.4698.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_38_sdr_6.4698.yaml"
+sha256 = "7c4678d7d8e400b8de62e9a5f5c3ea814faf447d3f47e7240bc1d65340ad8e76"
+size = 3822
+
+# cand 11 | COMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 441
+# note: dropped at default (harmless): skip_connection=False
+[models.roformer-model-melband-roformer-4stem-ep-7-by-zfturbo]
+model = "roformer-model-melband-roformer-4stem-ep-7-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stem-ep-7-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_ep_7_sdr_6.8652.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_7_sdr_6.8652.ckpt"
+sha256 = "bf2a6fd552005adc95b80f23d23517fa95a474c22f4490b31c4aafeee5003ca1"
+size = 81866140
+
+[[models.roformer-model-melband-roformer-4stem-ep-7-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_ep_7_sdr_6.8652.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_7_sdr_6.8652.yaml"
+sha256 = "ead1e5567c985f789a425c56db81fc0b2fe854590e33316556715ffb64290f22"
+size = 4081
+
+# cand 11 | COMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 88200 hop 882
+# note: dropped at default (harmless): skip_connection=False
+[models.roformer-model-melband-roformer-experimental-4stem-ep-166-by-zfturbo]
+model = "roformer-model-melband-roformer-experimental-4stem-ep-166-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-166-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_experimental_ep_166_sdr_6.7022.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_166_sdr_6.7022.ckpt"
+sha256 = "c8067adba1853a07cbd041c35915b08e9386fbd8516d619655a4ce458fef2636"
+size = 118636682
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-166-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_experimental_ep_166_sdr_6.7022_config_mel_128_4_1_88200_big_fft_4096.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_166_sdr_6.7022_config_mel_128_4_1_88200_big_fft_4096.yaml"
+sha256 = "26f9a3622e9dc8490574d5233e1cd3260dc084ba0f9eaf7cd43f1b69b40b5e62"
+size = 4081
+
+# cand 11 | COMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 882
+# note: dropped at default (harmless): skip_connection=False
+[models.roformer-model-melband-roformer-experimental-4stem-ep-48-by-zfturbo]
+model = "roformer-model-melband-roformer-experimental-4stem-ep-48-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-48-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_experimental_ep_48_sdr_7.0412.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_48_sdr_7.0412.ckpt"
+sha256 = "2faf9582ad8811ddc573925c54c91b5c8471cbe66805de404d5fb611d59adaac"
+size = 118634392
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-48-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_experimental_ep_48_sdr_7.0412_config_mel_128_4_1_352800_big_fft_4096.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_48_sdr_7.0412_config_mel_128_4_1_352800_big_fft_4096.yaml"
+sha256 = "a4854c6392b2e61920cc4ca36af940faf393bcc08c1e24cf16541f0c5ddb0202"
+size = 4081
+
+# cand 11 | COMPATIBLE | strict-load OK (model=1668 ckpt=1668 missing=0 unexpected=0 mismatch=0) | chunk 88200 hop 441
+# note: dropped at default (harmless): skip_connection=False
+[models.roformer-model-melband-roformer-experimental-4stem-ep-53-by-zfturbo]
+model = "roformer-model-melband-roformer-experimental-4stem-ep-53-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-53-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_experimental_ep_53_sdr_5.1235.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_53_sdr_5.1235.ckpt"
+sha256 = "b6b2d654d257cb84d4546846253a098dc3cf17ce87568c00e35e41f48c9b52e7"
+size = 29889628
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-53-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_experimental_ep_53_sdr_5.1235_config_mel_64_2_1_88200_experimental.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_53_sdr_5.1235_config_mel_64_2_1_88200_experimental.yaml"
+sha256 = "5eeb4a7139f0c26bcb43dc09ae424e93475dca8c92ccaa1ad9ffa5a4b1491cf8"
+size = 4080
+
+# cand 11 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# sha256 candidate (UNVERIFIED, not a download check): Politrees mirror LFS oid ca8799531fe51c94172cc047226209ed48bf7d8c02e04671795a15d2a1c318af; same size and byte-identical pickle header
+[models.roformer-model-mel-roformer-crowd-aufr33-viperx]
+model = "roformer-model-mel-roformer-crowd-aufr33-viperx"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v.1.0.4"
+source_revision = "v.1.0.4"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-mel-roformer-crowd-aufr33-viperx.artifacts]]
+kind = "checkpoint"
+name = "mel_band_roformer_crowd_aufr33_viperx_sdr_8.7144.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.4/mel_band_roformer_crowd_aufr33_viperx_sdr_8.7144.ckpt"
+sha256 = "ca8799531fe51c94172cc047226209ed48bf7d8c02e04671795a15d2a1c318af"
+size = 913096801
+
+[[models.roformer-model-mel-roformer-crowd-aufr33-viperx.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_crowd.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.4/model_mel_band_roformer_crowd.yaml"
+sha256 = "53faf2dd7e5f9c80be06d33da77c4ff0b1064e14ab17c84617341e217aa4102b"
+size = 1621
+
+# cand 11 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# sha256 candidate (UNVERIFIED, not a download check): Politrees mirror LFS oid 7c1c39191edc34e942ca7f2346ce6b6c0e1208a5f76349ffce6f696bd12910de; same size and byte-identical pickle header
+[models.roformer-model-mel-roformer-denoise-aufr33]
+model = "roformer-model-mel-roformer-denoise-aufr33"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v.1.0.7"
+source_revision = "v.1.0.7"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-mel-roformer-denoise-aufr33.artifacts]]
+kind = "checkpoint"
+name = "denoise_mel_band_roformer_aufr33_sdr_27.9959.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.7/denoise_mel_band_roformer_aufr33_sdr_27.9959.ckpt"
+sha256 = "7c1c39191edc34e942ca7f2346ce6b6c0e1208a5f76349ffce6f696bd12910de"
+size = 913097300
+
+[[models.roformer-model-mel-roformer-denoise-aufr33.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_denoise.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.7/model_mel_band_roformer_denoise.yaml"
+sha256 = "4ed1e51a5af5013d705710b31d8d56a8c66d24f385a12155a1ab255c2d51cd5c"
+size = 1621
+
+# cand 11 | COMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# sha256 candidate (UNVERIFIED, not a download check): Politrees mirror LFS oid a25e3b233722cd81e2de7b8e798a3fef29d4b9799ccacda60b0dc958a1e2a5bb; same size and byte-identical pickle header
+[models.roformer-model-mel-roformer-denoise-aufr33-aggr]
+model = "roformer-model-mel-roformer-denoise-aufr33-aggr"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v.1.0.7"
+source_revision = "v.1.0.7"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-mel-roformer-denoise-aufr33-aggr.artifacts]]
+kind = "checkpoint"
+name = "denoise_mel_band_roformer_aufr33_aggr_sdr_27.9768.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.7/denoise_mel_band_roformer_aufr33_aggr_sdr_27.9768.ckpt"
+sha256 = "a25e3b233722cd81e2de7b8e798a3fef29d4b9799ccacda60b0dc958a1e2a5bb"
+size = 913097300
+
+[[models.roformer-model-mel-roformer-denoise-aufr33-aggr.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_denoise.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v.1.0.7/model_mel_band_roformer_denoise.yaml"
+sha256 = "4ed1e51a5af5013d705710b31d8d56a8c66d24f385a12155a1ab255c2d51cd5c"
+size = 1621

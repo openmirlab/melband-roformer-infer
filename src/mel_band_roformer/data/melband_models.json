@@ -689,6 +689,354 @@
       "checkpoint": "kimmel_unwa_ft3_prev.ckpt",
       "config": "config_kimmel_unwa_ft.yaml",
       "category": "vocals"
+    },
+    "roformer-model-melband-roformer-invert-clean-by-becruily": {
+      "name": "MelBand Roformer Invert Clean (becruily)",
+      "checkpoint": "becruily_invert_clean.ckpt",
+      "config": "config_becruily_invert_clean.yaml",
+      "category": "denoise"
+    },
+    "roformer-model-melband-roformer-dereverb-8-256dim-6depth-by-anvuew": {
+      "name": "MelBand Roformer De-Reverb 8_256dim_6depth archive (anvuew)",
+      "checkpoint": "deverb_mel_band_roformer_8_256dim_6depth.ckpt",
+      "config": "deverb_mel_band_roformer_8_256dim_6depth.yaml",
+      "category": "dereverb"
+    },
+    "roformer-model-melband-roformer-dereverb-8-512dim-12depth-by-anvuew": {
+      "name": "MelBand Roformer De-Reverb 8_512dim_12depth archive (anvuew)",
+      "checkpoint": "deverb_mel_band_roformer_8_512dim_12depth.ckpt",
+      "config": "deverb_mel_band_roformer_8_512dim_12depth.yaml",
+      "category": "dereverb"
+    },
+    "syh99999-melband-roformer-4stems-ft-large-v1": {
+      "name": "MelBand Roformer 4Stems FT Large v1 (SYH99999)",
+      "checkpoint": "MelBandRoformer4StemFTLarge.ckpt",
+      "config": "config.yaml",
+      "category": "general"
+    },
+    "syh99999-melband-roformer-4stems-ft-large-v2": {
+      "name": "MelBand Roformer 4Stems FT Large v2 (SYH99999)",
+      "checkpoint": "ver2.ckpt",
+      "config": "config.yaml",
+      "category": "general"
+    },
+    "aname-melband-roformer-4stems-large-v1": {
+      "name": "MelBand Roformer 4Stems Large v1 (Aname)",
+      "checkpoint": "mel_band_roformer_4stems_large_ver1.ckpt",
+      "config": "config_large.yaml",
+      "category": "general"
+    },
+    "aname-melband-roformer-4stems-xl-v1": {
+      "name": "MelBand Roformer 4Stems XL v1 (Aname)",
+      "checkpoint": "mel_band_roformer_4stems_xl_ver1.ckpt",
+      "config": "config_xl.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-exp-fullness-by-gabox": {
+      "name": "MelBand Roformer Fullness (Gabox, experimental)",
+      "checkpoint": "Fullness.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv10-by-gabox": {
+      "name": "MelBand Roformer INSTV10 (Gabox, experimental)",
+      "checkpoint": "INSTV10.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv8-by-gabox": {
+      "name": "MelBand Roformer INSTV8 (Gabox, experimental)",
+      "checkpoint": "INSTV8.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv8n-by-gabox": {
+      "name": "MelBand Roformer INSTV8N (Gabox, experimental)",
+      "checkpoint": "INSTV8N.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv9-by-gabox": {
+      "name": "MelBand Roformer INSTV9 (Gabox, experimental)",
+      "checkpoint": "INSTV9.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-inst-fv8b-by-gabox": {
+      "name": "MelBand Roformer Inst_FV8b (Gabox, experimental)",
+      "checkpoint": "Inst_FV8b.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-inst-fv8-by-gabox": {
+      "name": "MelBand Roformer Inst_Fv8 (Gabox, experimental)",
+      "checkpoint": "Inst_Fv8.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-inst-fv9-by-gabox": {
+      "name": "MelBand Roformer Inst_Fv9 (Gabox, experimental)",
+      "checkpoint": "Inst_Fv9.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-karaoke-gaboxv2-by-gabox": {
+      "name": "MelBand Roformer Karaoke_GaboxV2 (Gabox, experimental)",
+      "checkpoint": "Karaoke_GaboxV2.ckpt",
+      "config": "karaokegabox_1750911344.yaml",
+      "category": "karaoke"
+    },
+    "roformer-model-melband-roformer-exp-lead-vocaldereverb-by-gabox": {
+      "name": "MelBand Roformer Lead_VocalDereverb (Gabox, experimental)",
+      "checkpoint": "Lead_VocalDereverb.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "dereverb"
+    },
+    "roformer-model-melband-roformer-exp-inst-fv7b-by-gabox": {
+      "name": "MelBand Roformer inst_fv7b (Gabox, experimental)",
+      "checkpoint": "inst_fv7b.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv7beta-by-gabox": {
+      "name": "MelBand Roformer instv7beta (Gabox, experimental)",
+      "checkpoint": "instv7beta.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv7beta2-by-gabox": {
+      "name": "MelBand Roformer instv7beta2 (Gabox, experimental)",
+      "checkpoint": "instv7beta2.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv7beta3-by-gabox": {
+      "name": "MelBand Roformer instv7beta3 (Gabox, experimental)",
+      "checkpoint": "instv7beta3.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-instv7plus-by-gabox": {
+      "name": "MelBand Roformer instv7plus (Gabox, experimental)",
+      "checkpoint": "instv7plus.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "gabox-melband-roformer-exp-small-inst": {
+      "name": "MelBand Roformer small_inst (Gabox, experimental)",
+      "checkpoint": "small_inst.ckpt",
+      "config": "config_karaoke_small.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-exp-vocfv7beta1-by-gabox": {
+      "name": "MelBand Roformer vocfv7beta1 (Gabox, experimental)",
+      "checkpoint": "vocfv7beta1.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-exp-vocfv7beta2-by-gabox": {
+      "name": "MelBand Roformer vocfv7beta2 (Gabox, experimental)",
+      "checkpoint": "vocfv7beta2.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-exp-vocfv7beta3-by-gabox": {
+      "name": "MelBand Roformer vocfv7beta3 (Gabox, experimental)",
+      "checkpoint": "vocfv7beta3.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-inst-experimentalv1-by-gabox": {
+      "name": "MelBand Roformer Inst_ExperimentalV1 (Gabox)",
+      "checkpoint": "Inst_ExperimentalV1.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxfv7z-by-gabox": {
+      "name": "MelBand Roformer Inst_GaboxFv7z (Gabox)",
+      "checkpoint": "Inst_GaboxFv7z.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxfv8-by-gabox": {
+      "name": "MelBand Roformer Inst_GaboxFv8 (Gabox)",
+      "checkpoint": "Inst_GaboxFv8.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxfv9-by-gabox": {
+      "name": "MelBand Roformer Inst_GaboxFv9 (Gabox)",
+      "checkpoint": "Inst_GaboxFv9.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-fv4-by-gabox": {
+      "name": "MelBand Roformer inst_Fv4 (Gabox)",
+      "checkpoint": "inst_Fv4.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-fv4noise-by-gabox": {
+      "name": "MelBand Roformer inst_Fv4Noise (Gabox)",
+      "checkpoint": "inst_Fv4Noise.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gabox2-by-gabox": {
+      "name": "MelBand Roformer inst_gabox2 (Gabox)",
+      "checkpoint": "inst_gabox2.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxbv1-by-gabox": {
+      "name": "MelBand Roformer inst_gaboxBv1 (Gabox)",
+      "checkpoint": "inst_gaboxBv1.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxflowersv10-by-gabox": {
+      "name": "MelBand Roformer inst_gaboxFlowersV10 (Gabox)",
+      "checkpoint": "inst_gaboxFlowersV10.ckpt",
+      "config": "v10.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxfv1-by-gabox": {
+      "name": "MelBand Roformer inst_gaboxFv1 (Gabox)",
+      "checkpoint": "inst_gaboxFv1.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-inst-gaboxfv2-by-gabox": {
+      "name": "MelBand Roformer inst_gaboxFv2 (Gabox)",
+      "checkpoint": "inst_gaboxFv2.ckpt",
+      "config": "inst_gabox.yaml",
+      "category": "instrumental"
+    },
+    "gabox-melband-roformer-small-karaoke-gaboxaufr": {
+      "name": "MelBand Roformer small_karaoke_gaboxaufr (Gabox)",
+      "checkpoint": "small_karaoke_gaboxaufr.ckpt",
+      "config": "config_karaoke_small.yaml",
+      "category": "karaoke"
+    },
+    "roformer-model-melband-roformer-voc-fv5-by-gabox": {
+      "name": "MelBand Roformer voc_fv5 (Gabox)",
+      "checkpoint": "voc_fv5.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-voc-fv6-by-gabox": {
+      "name": "MelBand Roformer voc_fv6 (Gabox)",
+      "checkpoint": "voc_fv6.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-voc-fv7-by-gabox": {
+      "name": "MelBand Roformer voc_fv7 (Gabox)",
+      "checkpoint": "voc_fv7.ckpt",
+      "config": "v7.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-voc-gabox-by-gabox": {
+      "name": "MelBand Roformer voc_gabox (Gabox)",
+      "checkpoint": "voc_gabox.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "roformer-model-melband-roformer-voc-gabox2-by-gabox": {
+      "name": "MelBand Roformer voc_gabox2 (Gabox)",
+      "checkpoint": "voc_gabox2.ckpt",
+      "config": "voc_gabox.yaml",
+      "category": "vocals"
+    },
+    "zfturbo-melband-roformer-4stem-ep-1": {
+      "name": "MelBand Roformer 4-stem ep 1 SDR 8.2175. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_1_sdr_8.2175.ckpt",
+      "config": "model_mel_band_roformer_ep_1_sdr_8.2175.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-4stem-ep-38": {
+      "name": "MelBand Roformer 4-stem ep 38 SDR 6.4698. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_38_sdr_6.4698.ckpt",
+      "config": "model_mel_band_roformer_ep_38_sdr_6.4698.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-4stem-ep-7": {
+      "name": "MelBand Roformer 4-stem ep 7 SDR 6.8652. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_7_sdr_6.8652.ckpt",
+      "config": "model_mel_band_roformer_ep_7_sdr_6.8652.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-experimental-4stem-ep-166": {
+      "name": "MelBand Roformer 4-stem experimental ep 166 SDR 6.7022. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_166_sdr_6.7022.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_166_sdr_6.7022_config_mel_128_4_1_88200_big_fft_4096.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-experimental-4stem-ep-48": {
+      "name": "MelBand Roformer 4-stem experimental ep 48 SDR 7.0412. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_48_sdr_7.0412.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_48_sdr_7.0412_config_mel_128_4_1_352800_big_fft_4096.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-experimental-4stem-ep-53": {
+      "name": "MelBand Roformer 4-stem experimental ep 53 SDR 5.1235. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235_config_mel_64_2_1_88200_experimental.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-4stem-ep-168": {
+      "name": "MelBand Roformer 4-stem ep 168 SDR 7.8127. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_168_sdr_7.8127.ckpt",
+      "config": "model_mel_band_roformer_ep_168_sdr_7.8127_config_mel_256_6_1_88200.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-experimental-4stem-ep-15": {
+      "name": "MelBand Roformer 4-stem experimental ep 15 SDR 6.4908. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.yaml",
+      "category": "general"
+    },
+    "zfturbo-melband-roformer-experimental-4stem-ep-9": {
+      "name": "MelBand Roformer 4-stem experimental ep 9 SDR 6.5254. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stem-ep-1-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem ep 1 SDR 8.2175. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_1_sdr_8.2175.ckpt",
+      "config": "model_mel_band_roformer_ep_1_sdr_8.2175.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stem-ep-38-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem ep 38 SDR 6.4698. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_38_sdr_6.4698.ckpt",
+      "config": "model_mel_band_roformer_ep_38_sdr_6.4698.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-4stem-ep-7-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem ep 7 SDR 6.8652. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_ep_7_sdr_6.8652.ckpt",
+      "config": "model_mel_band_roformer_ep_7_sdr_6.8652.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-experimental-4stem-ep-166-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem experimental ep 166 SDR 6.7022. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_166_sdr_6.7022.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_166_sdr_6.7022_config_mel_128_4_1_88200_big_fft_4096.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-experimental-4stem-ep-48-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem experimental ep 48 SDR 7.0412. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_48_sdr_7.0412.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_48_sdr_7.0412_config_mel_128_4_1_352800_big_fft_4096.yaml",
+      "category": "general"
+    },
+    "roformer-model-melband-roformer-experimental-4stem-ep-53-by-zfturbo": {
+      "name": "MelBand Roformer 4-stem experimental ep 53 SDR 5.1235. (ZFTurbo)",
+      "checkpoint": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235.ckpt",
+      "config": "model_mel_band_roformer_experimental_ep_53_sdr_5.1235_config_mel_64_2_1_88200_experimental.yaml",
+      "category": "general"
     }
   }
 }

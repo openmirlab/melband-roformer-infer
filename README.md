@@ -255,14 +255,20 @@ print(DEFAULT_MODEL)  # "melband-roformer-kim-vocals"
 | `pcunwa-melband-roformer-small-v1` | vocals | Direct pcunwa Small V1 checkpoint |
 | `pcunwa-melband-roformer-inst-v1` ... `pcunwa-melband-roformer-inst-v1-plus-test` | instrumental | Direct pcunwa Instrumental V1 variants |
 | `pcunwa-kimmel-ft` ... `pcunwa-kimmel-ft3-prev` | vocals | Direct pcunwa Kim fine-tuned variants |
-| ... | ... | See `--list-models` for 115 models |
+| ... | ... | See `--list-models` for 173 models |
 
 **Categories**: vocals, instrumental, instvoc, karaoke, guitar, denoise, dereverb, crowd, general, aspiration
 
-The package-owned TOML metadata contains 37 directly declared models (74
-artifacts), including all 20 direct pcunwa Mel-Band checkpoints and InstVoc
-Duality V1/V2. The larger 115-model legacy registry includes entries that have
-not all been verified usable. The weight files remain runtime
+The package-owned TOML metadata contains 104 directly declared models (208
+artifacts), each pinned to a source revision with SHA-256 and size: all 20
+direct pcunwa Mel-Band checkpoints, InstVoc Duality V1/V2, and (added
+2026-12-18) the GaboxR67 Mel-Band collection, becruily invert-clean, the SYH99999
+FT series, anvuew's dereverb archives and ZFTurbo's crowd, denoise and 4-stem
+release checkpoints. Every model added on 2026-12-18 was downloaded,
+strict-loaded and run on a 12-second excerpt on CUDA before it was listed. Many
+of these cards state no licence (`license = "none-stated"` in the TOML); check a
+model's terms before using it. The larger 173-model legacy registry includes
+entries that have not all been verified usable. The weight files remain runtime
 downloads; the pcunwa repositories currently do not declare an explicit weight
 license in their cards or repository files.
 
