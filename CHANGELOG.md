@@ -19,6 +19,11 @@
   matching settings our model equals MSST's bit for bit (CPU fp32, ZFTurbo ep_15).
 - Seven 4-stem checkpoints that need it: SYH99999 4 Stems FT Large v1/v2, Aname 4 Stems
   Large/XL, ZFTurbo ep_168 and experimental ep_15/ep_9 (category `general`).
+- Gabox small instrumental (experimental) and small karaoke checkpoints. Their
+  upstream `config_karaoke_small.yaml` indents `inference:` under `training:`, so this
+  package ships a corrected copy (`configs/config_karaoke_small_gabox_fixed.yaml`;
+  only that block is moved, and the python/tuple tag is dropped like in the other
+  bundled configs). Both strict-load and separate a 12 s excerpt on CUDA.
 
 ## [0.2.0] - 2026-12-18
 
