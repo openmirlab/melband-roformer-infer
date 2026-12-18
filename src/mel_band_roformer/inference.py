@@ -189,6 +189,7 @@ def run_folder(
         print(f"\nProcessing track {track_number}/{total_tracks}: {path.name}")
 
         mix, sr = sf.read(path)
+        original_mix = mix          # the decoded file as read; reused for the residual below
         original_mono = False
         if len(mix.shape) == 1:
             original_mono = True
@@ -227,7 +228,6 @@ def run_folder(
             if original_mono:
                 vocals_output = vocals_output[:, 0]
 
-            original_mix, _ = sf.read(path)
             instrumental = original_mix - vocals_output
 
             instrumental_path = store_dir / f"{path.stem}_{residual_output_id}{suffix}"
