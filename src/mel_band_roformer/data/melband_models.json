@@ -689,6 +689,18 @@
       "checkpoint": "kimmel_unwa_ft3_prev.ckpt",
       "config": "config_kimmel_unwa_ft.yaml",
       "category": "vocals"
+    },
+    "roformer-model-melband-roformer-exp-small-inst-by-gabox": {
+      "name": "MelBand Roformer Small Inst experimental (Gabox)",
+      "checkpoint": "small_inst.ckpt",
+      "config": "config_karaoke_small_gabox_fixed.yaml",
+      "category": "instrumental"
+    },
+    "roformer-model-melband-roformer-small-karaoke-gaboxaufr-by-gabox": {
+      "name": "MelBand Roformer Small Karaoke (Gabox, aufr)",
+      "checkpoint": "small_karaoke_gaboxaufr.ckpt",
+      "config": "config_karaoke_small_gabox_fixed.yaml",
+      "category": "karaoke"
     }
   }
 }

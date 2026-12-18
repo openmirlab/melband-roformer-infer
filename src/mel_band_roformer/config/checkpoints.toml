@@ -777,3 +777,45 @@ name = "config_dereverb_echo_mel_band_roformer_v2.yaml"
 url = "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_dereverb_echo_mel_band_roformer_v2.yaml"
 sha256 = "b801c49dbc09372f85281127adde7ded28f475d98e9940efba4a2f45202b38f2"
 size = 1105
+
+[models.roformer-model-melband-roformer-exp-small-inst-by-gabox]
+model = "roformer-model-melband-roformer-exp-small-inst-by-gabox"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository; config corrected and shipped by this package (upstream indents inference: under training:)"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-exp-small-inst-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "small_inst.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/experimental/small_inst.ckpt"
+sha256 = "31c0a91d60aac2bdc6ee4a53bf7ebd0370e6e894f6b22a1e37511e05eecca335"
+size = 202573672
+
+[[models.roformer-model-melband-roformer-exp-small-inst-by-gabox.artifacts]]
+kind = "config"
+name = "config_karaoke_small_gabox_fixed.yaml"
+url = "https://raw.githubusercontent.com/openmirlab/melband-roformer-infer/8e737b4f12ded6b8ddb04f44bd1231c80429389d/src/mel_band_roformer/configs/config_karaoke_small_gabox_fixed.yaml"
+sha256 = "35810514027300e99530caf8bd73f3d58de4304be5dd99587f10a82c5f5ec25d"
+size = 1471
+
+[models.roformer-model-melband-roformer-small-karaoke-gaboxaufr-by-gabox]
+model = "roformer-model-melband-roformer-small-karaoke-gaboxaufr-by-gabox"
+license = "none-stated"
+provenance = "GaboxR67/MelBandRoformers Hugging Face repository; config corrected and shipped by this package (upstream indents inference: under training:)"
+source_revision = "7860d31d8cc1c73b46c1cbdc2b497210c97478ae"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-small-karaoke-gaboxaufr-by-gabox.artifacts]]
+kind = "checkpoint"
+name = "small_karaoke_gaboxaufr.ckpt"
+url = "https://huggingface.co/GaboxR67/MelBandRoformers/resolve/7860d31d8cc1c73b46c1cbdc2b497210c97478ae/melbandroformers/karaoke/small_karaoke_gaboxaufr.ckpt"
+sha256 = "6182fc508c0791d5a2ee4121b51f5ae9115a1bdbd209a8688b0620f4fd17fdca"
+size = 202574227
+
+[[models.roformer-model-melband-roformer-small-karaoke-gaboxaufr-by-gabox.artifacts]]
+kind = "config"
+name = "config_karaoke_small_gabox_fixed.yaml"
+url = "https://raw.githubusercontent.com/openmirlab/melband-roformer-infer/8e737b4f12ded6b8ddb04f44bd1231c80429389d/src/mel_band_roformer/configs/config_karaoke_small_gabox_fixed.yaml"
+sha256 = "35810514027300e99530caf8bd73f3d58de4304be5dd99587f10a82c5f5ec25d"
+size = 1471
