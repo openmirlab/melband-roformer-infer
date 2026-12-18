@@ -132,9 +132,22 @@ Measured with the default Kim vocals model on an RTX 4090 (torch 2.9.1+cu128):
 | 5 minutes | 2.42 GB | 1.17 GB |
 | 30 minutes | 4.01 GB | 1.17 GB |
 
-Processing time is unchanged. Host RAM still grows with length, because the
-separated stems are returned in memory (4.7 GB at 30 minutes for this
-single-stem model, about 1 GB more than before).
+Host RAM still grows with length, because the separated stems are returned in
+memory (4.7 GB at 30 minutes for this single-stem model).
+
+Inside each chunk, the time and frequency transformers process rows that never
+interact (one band, or one frame, per row). For input shapes listed in
+`VERIFIED_ROW_GROUPS`, those rows run in smaller groups. That lowers the peak
+and, on the tested GPU, is also faster. A shape is listed only after measuring
+that its group count gives bit-identical results; unlisted shapes run as
+before. For example, models with `chunk_size` 485100 had no exact count and
+are unchanged. Measured on a 270-second song (RTX 4090, torch 2.9.1+cu128),
+median of three interleaved runs:
+
+| Model | Peak GPU memory | Time |
+|---|---:|---:|
+| Kim vocals (default) | 1.17 → 0.84 GB | 8.0 → 6.5 s |
+| big-beta-6 | 1.88 → 1.29 GB | 9.4 → 6.4 s |
 
 ## Quick Start
 

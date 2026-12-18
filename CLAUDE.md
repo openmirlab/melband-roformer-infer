@@ -230,3 +230,14 @@ Install the current source from `https://github.com/openmirlab/melband-roformer-
 - `tests/test_memory_length.py` fails on the previous main (400 s peaks 0.38 GB above
   40 s) and passes with this change; it self-skips without CUDA or the cached checkpoint.
 
+## Row groups (2026-12-18, issue 5)
+
+- `_row_grouped` runs Transformer rows in groups when the input shape `(rows, sequence,
+  dim)` is in `VERIFIED_ROW_GROUPS`. Exact counts are shape-specific: chunk 352800 /
+  dim 384 (Kim, voc-fv4) and chunk 529200 / dim 512 (big-beta-6) have them; chunk
+  485100 / dim 384 (big-beta5e, inst, karaoke, bleed-suppressor) had none from 1 to 16.
+- Verified: Kim golden bit-exact; Kim, big-beta-6 and big-beta5e identical to main on a
+  5-minute song; idle interleaved A/B: Kim 8.0 -> 6.5 s, big-beta-6 9.4 -> 6.4 s; the
+  unlisted big-beta5e showed no measurable change in an order-balanced 6-round run.
+  `test_memory_length` fails without row groups (Kim 1.17 GB > 1.0 GB).
+
