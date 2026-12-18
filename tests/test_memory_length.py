@@ -25,3 +25,6 @@ def test_peak_gpu_memory_independent_of_length():
     session.close()
     # A whole-track GPU accumulator adds ~64 MB per extra minute even for one stem.
     assert peaks[1] - peaks[0] < 30e6, [p / 1e9 for p in peaks]
+    if torch.cuda.get_device_name(0) == "NVIDIA GeForce RTX 4090" and torch.__version__ == "2.9.1+cu128":
+        # Verified row groups bring the Kim peak from 1.17 GB to 0.84 GB on the recorded stack.
+        assert peaks[0] < 1.0e9, peaks[0] / 1e9
