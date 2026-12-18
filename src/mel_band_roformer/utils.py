@@ -72,6 +72,22 @@ def get_windowing_array(window_size, fade_size, device):
     window[:fade_size] *= fadein
     return window.to(device)
 
+def prepare_model_for_inference(model, device):
+    """Eval mode, frozen parameters and, on CUDA, fp16 storage for Linear weights.
+
+    demix_track runs the model under CUDA fp16 autocast, which casts every Linear weight
+    to fp16 before use anyway; storing them in fp16 gives identical results with half the
+    weight memory, and frozen parameters stop autocast from caching extra cast copies.
+    Norm scales and other parameters stay fp32."""
+    model.eval().requires_grad_(False)
+    if torch.device(device).type != "cuda":
+        return model
+    for module in model.modules():
+        if isinstance(module, nn.Linear):
+            module.to(torch.float16)
+    return model
+
+
 def demix_track(config, model, mix, device, first_chunk_time=None):
     # chunk_size can be in inference or audio section depending on config version
     if hasattr(config.inference, 'chunk_size'):
@@ -97,9 +113,13 @@ def demix_track(config, model, mix, device, first_chunk_time=None):
             else:
                 req_shape = (len(config.training.instruments),) + tuple(mix.shape)
 
-            mix = mix.to(device)
-            result = torch.zeros(req_shape, dtype=torch.float32).to(device)
-            counter = torch.zeros(req_shape, dtype=torch.float32).to(device)
+            # Whole-track tensors stay on the CPU, so GPU memory no longer grows with input
+            # length; only the current chunk and its weighted output visit the device. The
+            # weighted product is still computed on the device and the fp32 additions and the
+            # final division are IEEE-exact on either device, so outputs are unchanged.
+            mix = mix.cpu()
+            result = torch.zeros(req_shape, dtype=torch.float32)
+            counter = torch.zeros(mix.shape[-1], dtype=torch.float32)   # identical for every stem and channel
 
             i = 0
             total_length = mix.shape[1]
@@ -122,7 +142,7 @@ def demix_track(config, model, mix, device, first_chunk_time=None):
                 if first_chunk and i == 0:
                     chunk_start_time = time.time()
 
-                x = model(part.unsqueeze(0))[0]
+                x = model(part.unsqueeze(0).to(device))[0]
 
                 window = windowing_array.clone()
                 if i == 0:
@@ -130,8 +150,8 @@ def demix_track(config, model, mix, device, first_chunk_time=None):
                 elif i + C >= total_length:
                     window[-fade_size:] = 1
 
-                result[..., i:i+length] += x[..., :length] * window[..., :length]
-                counter[..., i:i+length] += window[..., :length]
+                result[..., i:i+length] += (x[..., :length] * window[..., :length]).cpu()
+                counter[i:i+length] += window[:length].cpu()
                 i += step
 
                 if first_chunk and i == step:
@@ -148,8 +168,8 @@ def demix_track(config, model, mix, device, first_chunk_time=None):
                     sys.stdout.flush()
 
             print()
-            estimated_sources = result / counter
-            estimated_sources = estimated_sources.cpu().numpy()
+            result /= counter                      # in place: no second full-length copy on the host
+            estimated_sources = result.numpy()
             np.nan_to_num(estimated_sources, copy=False, nan=0.0)
 
             if mix.shape[1] > 2 * border and border > 0:

@@ -105,13 +105,13 @@ class MelBandRoformerSession:
     def _load_torch(self) -> None:
         """The shipped Torch construction path, preserved step for step."""
         from .inference import _resolve_device
-        from .utils import get_model_from_config, load_checkpoint_state
+        from .utils import get_model_from_config, load_checkpoint_state, prepare_model_for_inference
 
         self._model = get_model_from_config("mel_band_roformer", self._config)
         self._verify_checkpoint_hash()
         self._model.load_state_dict(load_checkpoint_state(self.model_path, map_location="cpu"))
         target = _resolve_device(self.device)
-        self._model = self._model.to(target).eval()
+        self._model = prepare_model_for_inference(self._model.to(target), target)
         self.device = target
 
     def infer(

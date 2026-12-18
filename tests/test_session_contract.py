@@ -22,6 +22,12 @@ class _Model:
     def eval(self):
         return self
 
+    def requires_grad_(self, _flag):
+        return self
+
+    def modules(self):
+        return iter(())
+
     def cpu(self):
         self.cpu_calls += 1
         return self

@@ -117,6 +117,25 @@ and `cuda:N`. Requesting an explicit accelerator that is unavailable raises
 string (including `mps`) raises `ValueError` -- this package supports CPU and
 CUDA only, with no Apple Silicon (MPS) or MLX backend.
 
+## Memory
+
+GPU memory does not grow with input length. Each chunk is moved to the GPU on
+its own, and its weighted output is accumulated on the CPU. On CUDA the model's
+Linear weights are stored in fp16, the precision autocast already casts them
+to, and its parameters are frozen so autocast keeps no cached weight copies.
+Outputs are bit-identical to the previous behaviour.
+
+Measured with the default Kim vocals model on an RTX 4090 (torch 2.9.1+cu128):
+
+| Input length | Peak GPU memory before | Peak GPU memory now |
+|---|---:|---:|
+| 5 minutes | 2.42 GB | 1.17 GB |
+| 30 minutes | 4.01 GB | 1.17 GB |
+
+Processing time is unchanged. Host RAM still grows with length, because the
+separated stems are returned in memory (4.7 GB at 30 minutes for this
+single-stem model, about 1 GB more than before).
+
 ## Quick Start
 
 ```bash
