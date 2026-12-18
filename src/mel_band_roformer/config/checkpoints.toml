@@ -777,3 +777,164 @@ name = "config_dereverb_echo_mel_band_roformer_v2.yaml"
 url = "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_dereverb_echo_mel_band_roformer_v2.yaml"
 sha256 = "b801c49dbc09372f85281127adde7ded28f475d98e9940efba4a2f45202b38f2"
 size = 1105
+
+[models.roformer-model-melband-roformer-4stems-ft-large-v1-by-syh99999]
+model = "roformer-model-melband-roformer-4stems-ft-large-v1-by-syh99999"
+license = "apache-2.0"
+provenance = "SYH99999/MelBandRoformer4StemFTLarge Hugging Face repository"
+source_revision = "62371baf060e8205915b4e6e3f9459fc016b6dd1"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stems-ft-large-v1-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "MelBandRoformer4StemFTLarge.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformer4StemFTLarge/resolve/62371baf060e8205915b4e6e3f9459fc016b6dd1/MelBandRoformer4StemFTLarge.ckpt"
+sha256 = "590358e6abe3255d87d7173ca2e4005de082f14cbb466ea4c5ffedbcc3964506"
+size = 3764030874
+
+[[models.roformer-model-melband-roformer-4stems-ft-large-v1-by-syh99999.artifacts]]
+kind = "config"
+name = "config.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformer4StemFTLarge/resolve/62371baf060e8205915b4e6e3f9459fc016b6dd1/config.yaml"
+sha256 = "78e7b1da662fce6045fc5d8737e940e5f25c4c4045ca9e0458de1606a93df479"
+size = 1809
+
+# cand 9 | INCOMPATIBLE | strict-load OK (model=1812 ckpt=1812 missing=0 unexpected=0 mismatch=0) | chunk 485100 hop 882
+# reason: config sets skip_connection: True; key is dropped by the allowlist and the class has no skip-connection branch, so strict-load passes but outputs are wrong
+[models.roformer-model-melband-roformer-4stems-ft-large-v2-by-syh99999]
+model = "roformer-model-melband-roformer-4stems-ft-large-v2-by-syh99999"
+license = "apache-2.0"
+provenance = "SYH99999/MelBandRoformer4StemFTLarge Hugging Face repository"
+source_revision = "62371baf060e8205915b4e6e3f9459fc016b6dd1"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stems-ft-large-v2-by-syh99999.artifacts]]
+kind = "checkpoint"
+name = "ver2.ckpt"
+url = "https://huggingface.co/SYH99999/MelBandRoformer4StemFTLarge/resolve/62371baf060e8205915b4e6e3f9459fc016b6dd1/ver2.ckpt"
+sha256 = "835ce9fa6651769c28ad5a2c87f9220b003a461d7d6c57ebe0898fff5479138c"
+size = 3764030874
+
+[[models.roformer-model-melband-roformer-4stems-ft-large-v2-by-syh99999.artifacts]]
+kind = "config"
+name = "config.yaml"
+url = "https://huggingface.co/SYH99999/MelBandRoformer4StemFTLarge/resolve/62371baf060e8205915b4e6e3f9459fc016b6dd1/config.yaml"
+sha256 = "78e7b1da662fce6045fc5d8737e940e5f25c4c4045ca9e0458de1606a93df479"
+size = 1809
+
+# cand 10 | INCOMPATIBLE | strict-load OK (model=1812 ckpt=1812 missing=0 unexpected=0 mismatch=0) | chunk 661500 hop 882
+# reason: config sets skip_connection: True; key is dropped by the allowlist and the class has no skip-connection branch, so strict-load passes but outputs are wrong
+[models.roformer-model-melband-roformer-4stems-large-v1-by-aname]
+model = "roformer-model-melband-roformer-4stems-large-v1-by-aname"
+license = "apache-2.0"
+provenance = "Aname-Tommy/melbandroformer4stems Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror)"
+source_revision = "78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stems-large-v1-by-aname.artifacts]]
+kind = "checkpoint"
+name = "mel_band_roformer_4stems_large_ver1.ckpt"
+url = "https://huggingface.co/Aname-Tommy/melbandroformer4stems/resolve/78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4/mel_band_roformer_4stems_large_ver1.ckpt"
+sha256 = "a2ca1ac95e203d2630994c3d4a0cebabd7160e70bb010adab794843340fb704f"
+size = 3764030874
+
+[[models.roformer-model-melband-roformer-4stems-large-v1-by-aname.artifacts]]
+kind = "config"
+name = "config_large.yaml"
+url = "https://huggingface.co/Aname-Tommy/melbandroformer4stems/resolve/78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4/config_large.yaml"
+sha256 = "65eaffebffcf09d496e35ee9340a9089e869aebdb30b203f883c2c9dbda6b0b0"
+size = 4606
+
+# cand 10 | INCOMPATIBLE | strict-load OK (model=1908 ckpt=1908 missing=0 unexpected=0 mismatch=0) | chunk 661500 hop 882
+# reason: config sets skip_connection: True; key is dropped by the allowlist and the class has no skip-connection branch, so strict-load passes but outputs are wrong
+[models.roformer-model-melband-roformer-4stems-xl-v1-by-aname]
+model = "roformer-model-melband-roformer-4stems-xl-v1-by-aname"
+license = "apache-2.0"
+provenance = "Aname-Tommy/melbandroformer4stems Hugging Face repository (same LFS oid as Politrees/UVR_resources mirror)"
+source_revision = "78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stems-xl-v1-by-aname.artifacts]]
+kind = "checkpoint"
+name = "mel_band_roformer_4stems_xl_ver1.ckpt"
+url = "https://huggingface.co/Aname-Tommy/melbandroformer4stems/resolve/78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4/mel_band_roformer_4stems_xl_ver1.ckpt"
+sha256 = "ca5f7c78543d84c369319f226b7337a6cc0b2e1a75d20409fc3ebde32686e94b"
+size = 6411087858
+
+[[models.roformer-model-melband-roformer-4stems-xl-v1-by-aname.artifacts]]
+kind = "config"
+name = "config_xl.yaml"
+url = "https://huggingface.co/Aname-Tommy/melbandroformer4stems/resolve/78c9bfdc3ac4122673fb2b6b19a6924e8e89e3a4/config_xl.yaml"
+sha256 = "2d6543182416377f28e31f8f4b7bbe5c4004e1b82a864f782a5d68fd8d2eb066"
+size = 4607
+
+# cand 7 | INCOMPATIBLE | strict-load OK (model=684 ckpt=684 missing=0 unexpected=0 mismatch=0) | chunk 352800 hop 441
+# reason: config unusable by demix_track: AttributeError: "'inference'" (training/inference sections malformed or missing)
+# note: dropped at default (harmless): skip_connection=False
+# PAIRING (unverified): experimental/ has no config; config chosen by filename family, architecture checked by strict-load; small arch matches config_karaoke_small.yaml (dim384 depth6 mlp1) but that config is malformed
+[models.roformer-model-melband-roformer-4stem-ep-168-by-zfturbo]
+model = "roformer-model-melband-roformer-4stem-ep-168-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-4stem-ep-168-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_ep_168_sdr_7.8127.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_168_sdr_7.8127.ckpt"
+sha256 = "3138fef1739d5a922d50258ea50805e5b55a3e795a5b593fcb0650980b5d8128"
+size = 250899372
+
+[[models.roformer-model-melband-roformer-4stem-ep-168-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_ep_168_sdr_7.8127_config_mel_256_6_1_88200.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_ep_168_sdr_7.8127_config_mel_256_6_1_88200.yaml"
+sha256 = "7a07778d7f610d929c03caf7d9eb354bb4792d5e6a166da05e4b633ada346e09"
+size = 4080
+
+# cand 11 | INCOMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 176400 hop 441
+# reason: config sets skip_connection: True; key is dropped by the allowlist and the class has no skip-connection branch, so strict-load passes but outputs are wrong
+[models.roformer-model-melband-roformer-experimental-4stem-ep-15-by-zfturbo]
+model = "roformer-model-melband-roformer-experimental-4stem-ep-15-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-15-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_15_sdr_6.4908.ckpt"
+sha256 = "7164a4962b6e43a53cec05dcc866428a77b111d1569b2ba7bba103bc55a0127c"
+size = 81890712
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-15-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_experimental_ep_15_sdr_6.4908.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_15_sdr_6.4908.yaml"
+sha256 = "74171a422e38df67300d59e03c059ad8a291365994d1bdc40ee3991541425c1f"
+size = 4080
+
+# cand 11 | INCOMPATIBLE | strict-load OK (model=1716 ckpt=1716 missing=0 unexpected=0 mismatch=0) | chunk 176400 hop 441
+# reason: config sets skip_connection: True; key is dropped by the allowlist and the class has no skip-connection branch, so strict-load passes but outputs are wrong
+[models.roformer-model-melband-roformer-experimental-4stem-ep-9-by-zfturbo]
+model = "roformer-model-melband-roformer-experimental-4stem-ep-9-by-zfturbo"
+license = "none-stated"
+provenance = "ZFTurbo/Music-Source-Separation-Training GitHub release v1.0.11 (release carries no per-asset licence; repo code is MIT)"
+source_revision = "v1.0.11"
+updated_at = "2026-12-18"
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-9-by-zfturbo.artifacts]]
+kind = "checkpoint"
+name = "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.ckpt"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_9_sdr_6.5254.ckpt"
+sha256 = "8c25e58bca49df88438e96f9a7ac6f5e00cda64b7228384cd9af499ab9b88596"
+size = 177475814
+
+[[models.roformer-model-melband-roformer-experimental-4stem-ep-9-by-zfturbo.artifacts]]
+kind = "config"
+name = "model_mel_band_roformer_experimental_ep_9_sdr_6.5254.yaml"
+url = "https://github.com/ZFTurbo/Music-Source-Separation-Training/releases/download/v1.0.11/model_mel_band_roformer_experimental_ep_9_sdr_6.5254.yaml"
+sha256 = "d0ac1564ed34856d1035be2c485c56f63451054e2cc0a63576d62fcb75a056c1"
+size = 4080

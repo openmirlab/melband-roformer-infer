@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- `skip_connection` support, ported from upstream ZFTurbo MSST (MIT): before each layer
+  the outputs of all earlier layers are added. The config key used to be dropped
+  silently, which loaded such checkpoints strictly but produced wrong output. With
+  matching settings our model equals MSST's bit for bit (CPU fp32, ZFTurbo ep_15).
+- Seven 4-stem checkpoints that need it: SYH99999 4 Stems FT Large v1/v2, Aname 4 Stems
+  Large/XL, ZFTurbo ep_168 and experimental ep_15/ep_9 (category `general`).
+
 ## [0.2.0] - 2026-12-18
 
 ### Distribution
