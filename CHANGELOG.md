@@ -25,6 +25,12 @@
   only that block is moved, and the python/tuple tag is dropped like in the other
   bundled configs). Both strict-load and separate a 12 s excerpt on CUDA.
 
+- `zero_dc` config key, ported from upstream ZFTurbo MSST (MIT): zeroes the DC bin before
+  the inverse STFT. MSST now defaults it to on; here it defaults to off, so every existing
+  model's output is unchanged. With the same setting our model equals MSST's bit for bit
+  either way (CUDA fp32, Kim vocals); turning it on changes that model's output by
+  79 dB SNR.
+
 ## [0.2.0] - 2026-12-18
 
 ### Distribution

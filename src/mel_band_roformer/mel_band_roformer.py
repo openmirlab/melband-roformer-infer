@@ -301,10 +301,12 @@ class MelBandRoformer(Module):
             match_input_audio_length=False,  # if True, pad output tensor to match length of input tensor
             mlp_expansion_factor=4,
             skip_connection=False,  # upstream MSST: each layer also receives the sum of all earlier layer outputs
+            zero_dc=False,  # upstream MSST: zero the DC bin before the inverse STFT (MSST defaults to True)
     ):
         super().__init__()
 
         self.skip_connection = skip_connection
+        self.zero_dc = zero_dc
         self.stereo = stereo
         self.audio_channels = 2 if stereo else 1
         self.num_stems = num_stems
@@ -530,6 +532,10 @@ class MelBandRoformer(Module):
         # istft
 
         stft_repr = rearrange(stft_repr, 'b n (f s) t -> (b n s) f t', s=self.audio_channels)
+
+        # zero_dc follows upstream ZFTurbo MSST (MIT). Off by default so existing outputs are unchanged.
+        if self.zero_dc:
+            stft_repr[:, 0] = 0.
 
         recon_audio = torch.istft(stft_repr, **self.stft_kwargs, window=stft_window, return_complex=False,
                                   length=istft_length)

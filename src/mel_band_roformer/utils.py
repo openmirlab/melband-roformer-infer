@@ -53,6 +53,7 @@ def get_model_from_config(model_type, config):
             'multi_stft_resolution_loss_weight', 'multi_stft_resolutions_window_sizes',
             'multi_stft_hop_size', 'multi_stft_normalized', 'multi_stft_window_fn',
             'match_input_audio_length', 'mlp_expansion_factor', 'skip_connection',
+            'zero_dc',
         }
         model_config = {k: v for k, v in model_config.items() if k in valid_params}
 
